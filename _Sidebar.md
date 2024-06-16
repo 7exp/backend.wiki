@@ -1,1 +1,1 @@
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+[[https://github.com/7exp/backend/wiki/Register-User|alt=octocat]]
