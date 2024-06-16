@@ -4,6 +4,10 @@
 
 This endpoint allows the client to register a new user.
 
+#### Method
+
+- `POST`
+
 #### Request Body
 
 - `name` (string, required): The name of the user.
