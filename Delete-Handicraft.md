@@ -26,7 +26,6 @@ This endpoint allows the client to delete an existing handicraft.
 {
     "message": "Success message",
     "data":[],
-    }
 }
 
  ```
