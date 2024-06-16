@@ -1,1 +1,1 @@
-[[https://github.com/7exp/backend/wiki/Register-User|alt=octocat]]
+[Register User](https://github.com/7exp/backend/wiki/Register-User)
