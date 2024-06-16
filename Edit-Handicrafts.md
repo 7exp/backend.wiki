@@ -1,4 +1,4 @@
-### Create Handicrafts
+### Edit Handicrafts
 
 /handicrafts/(handicraft_id)
 
