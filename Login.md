@@ -4,6 +4,10 @@
 
 This endpoint allows the client to log in a user.
 
+#### Method
+
+- `POST`
+
 #### Request Body
     
 - `email` (string, required): The email address of the user.
