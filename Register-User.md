@@ -1,5 +1,7 @@
 ### Register User
 
+/auth/register
+
 This endpoint allows the client to register a new user.
 
 #### Request Body
