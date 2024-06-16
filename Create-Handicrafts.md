@@ -2,7 +2,7 @@
 
 /handicrafts
 
-This endpoint allows the client to log in a user.
+This endpoint allows the client to create a new handicraft.
 
 #### Method
 
