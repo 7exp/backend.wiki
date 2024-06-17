@@ -34,6 +34,9 @@
 ### [Like or Unlike](likes-or-Unlike-for-Handicraft)
 ### [Get User Like for Handicraft](Get-User-Like-for-Handicraft)
 
+# Recognition
+### [Recognition](Recognition)
+
 # User
 ### [Create User Data](Update-User)
 ### [Update User Password](Update-User-Password)
