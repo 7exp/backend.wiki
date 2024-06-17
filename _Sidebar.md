@@ -1,5 +1,5 @@
 # Overview
 ### [Quick start](Quick-start)	 
 
-# API
+# Auth
 ### [Register User](Register-User)
