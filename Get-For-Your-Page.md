@@ -14,7 +14,7 @@ This endpoint allows the client to get FYP for user with pagination.
 
 #### Request Params
     
-- `page` (string): page for pagination FYP .   
+- `page` (string): page for pagination FYP.   
 
 #### Response
 
