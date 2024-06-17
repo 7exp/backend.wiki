@@ -22,7 +22,7 @@ This endpoint allows the client to update an existing handicraft.
 
 - `waste` (array): waste used to make handicrafts.
 
-- `waste` (array): tags from handicrafts that have been made.    
+- `tags` (array): tags from handicrafts that have been made.    
 
 #### Response
 
