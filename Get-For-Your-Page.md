@@ -47,15 +47,15 @@ This endpoint allows the client to get FYP for user with pagination.
          "tag_name_1",
          "tag_name_2"
         ],
-        "likes": count_like,
-        "totalStep": count_step,
+        "likes": "count_like(integer)",
+        "totalStep": "count_step(integer)",
     }
   ],
   "pagination" : {
-     "page": current_page,
-     "pageSize": total_page,
-     "total_count": count_handicraft,
-     "last_page": last_page,
+     "page": "current_page(integer)",
+     "pageSize": "total_page(integer)",
+     "total_count": "count_handicraft(integer)",
+     "last_page": "last_page(integer)",
   }
 }
 
