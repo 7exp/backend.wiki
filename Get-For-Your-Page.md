@@ -1,0 +1,62 @@
+### Get For Your Page
+
+/dashboard/(user_id)?=1
+
+This endpoint allows the client to get FYP for user with pagination.
+
+#### Method
+
+- `GET`
+
+#### Request Authorization
+
+- `Barier Token` :  Used to access the API with JWT. 
+
+#### Request Params
+    
+- `page` (string): page for pagination FYP .   
+
+#### Response
+
+- Status: 200 OK
+    
+- Content-Type: application/json
+    
+
+##### Success Response
+
+``` json
+{
+    "message": "Success message",
+    "data": [
+    {
+        "id": "hadicraft_id",
+        "name": "handicraft_name",
+        "description": "handicraft_description",
+        "image": "image_handicraft_url"
+        "id_user": "user_id",
+        "createdAt": "create_time",
+        "updatedat": "update_time",
+        "createedBy": "user_name",
+        "image_user": "user_image",
+        "waste": [
+         "waste_name_1",
+         "waste_name_2"
+        ],  
+        "tags": [
+         "tag_name_1",
+         "tag_name_2"
+        ],
+        "likes": count_like,
+        "totalStep": count_step,
+    }
+  ],
+  "pagination" : {
+     "page": current_page,
+     "pageSize": total_page,
+     "total_count": count_handicraft,
+     "last_page": last_page,
+  }
+}
+
+ ```
