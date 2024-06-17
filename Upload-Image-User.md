@@ -1,12 +1,12 @@
 ### Upload User Image Profile
 
-/image/user/(id_user)
+/image/user/(user_id)
 
-This endpoint allows the client to upload their image.
+This endpoint allows the client to upload their profile image.
 
 #### Method
 
-- `POST`
+- `PUT`
 
 #### Authorization
 
