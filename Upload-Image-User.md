@@ -12,7 +12,7 @@ This endpoint allows the client to upload their image.
 
 - `Barier Token` :  Used to access the API with JWT. 
 
-#### Request Body (Form-data)
+#### Request Body `(Form-data)`
     
 - `image` (file, required): The image from user machine for profile image.  
 
