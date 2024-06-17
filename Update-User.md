@@ -2,7 +2,7 @@
 
 /users/(user_id)
 
-This endpoint allows the client to update an existing detail handicraft.
+This endpoint allows the client to update an existing user.
 
 #### Method
 
