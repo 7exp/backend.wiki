@@ -1,8 +1,8 @@
-### Get Recently Added Handicraft 
+### Get User Like for Handicraft
 
 /likes/(user_id)?page=1
 
-This endpoint allows the client to get user likes for handicrafts with pagination.
+This endpoint allows the client to get user likes for handicrafts with pagination, search by user id.
 
 #### Method
 
