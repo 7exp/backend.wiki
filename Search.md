@@ -1,6 +1,6 @@
-### Get Continue History
+### Get Search
 
-/dashboard/continue?query=related to handicrafts
+/handicrafts/search?query=related to handicrafts
 
 This endpoint allows the client to get handicraft by searching related to handicrafts.
 
