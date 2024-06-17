@@ -1,6 +1,6 @@
 ### Upload Image Handicraft
 
-/image/detailhandicraft/(handicraft_id)
+/image/handicraft/(handicraft_id)
 
 This endpoint allows the client to upload their handicraft image .
 
@@ -14,7 +14,7 @@ This endpoint allows the client to upload their handicraft image .
 
 #### Request Body `(Form-data)`
     
-- `image` (file, required): The image from user machine for image handicraft.  
+- `image` (file, required): The image from user machine for handicraft image.  
 
 #### Response
 
