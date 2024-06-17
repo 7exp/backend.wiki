@@ -4,7 +4,7 @@
 # Auth
 ### [Register User](Register-User)
 ### [Login User](Login-User)
-### [Get User Self](Get-User-Self)
+### [Get User Info](Get-User-Info)
 ### [Logout](Logout)
 
 # Dashboard
