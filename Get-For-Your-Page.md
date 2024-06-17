@@ -1,6 +1,6 @@
 ### Get For Your Page
 
-/dashboard/(user_id)?=1
+/dashboard/(user_id)?page=1
 
 This endpoint allows the client to get FYP for user with pagination.
 
