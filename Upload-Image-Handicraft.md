@@ -2,7 +2,7 @@
 
 /image/detailhandicraft/(handicraft_id)
 
-This endpoint allows the client to upload their image handicraft.
+This endpoint allows the client to upload their handicraft image .
 
 #### Method
 
