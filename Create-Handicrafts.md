@@ -26,7 +26,7 @@ This endpoint allows the client to create a new handicraft.
 
 #### Response
 
-- Status: 200 OK
+- Status: 201 OK
     
 - Content-Type: application/json
     
