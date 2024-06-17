@@ -1,4 +1,4 @@
-### User Self Data
+### User Info Data
 
 /auth/login
 
