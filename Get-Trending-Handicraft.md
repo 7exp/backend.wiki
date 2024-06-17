@@ -14,7 +14,7 @@ This endpoint allows the client to get trending handicraft for user with paginat
 
 #### Request Params
     
-- `page` (string): page for pagination FYP.   
+- `page` (string): page for pagination Trending.   
 
 #### Response
 
