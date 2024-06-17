@@ -37,7 +37,7 @@ This endpoint allows the client to create a new detail handicraft.
         "handicraft_id": "hadicraft_id",
         "name": "detail_handicraft_name",
         "description": "detail_handicraft_description",
-        "step_number": "detail_handicraft_step(integer)",
+        "step_number": detail_handicraft_step,
         "createAt": "create_time",
         "updateAt": "update_time",
     }
