@@ -36,7 +36,7 @@ This endpoint allows the client to get FYP for user with pagination.
         "image": "image_handicraft_url"
         "id_user": "user_id",
         "createdAt": "create_time",
-        "updatedat": "update_time",
+        "updatedAt": "update_time",
         "createedBy": "user_name",
         "image_user": "user_image",
         "waste": [
