@@ -8,4 +8,4 @@
 ### [Logout](Logout)
 
 # Dashboard
-### [For Your Page](For-Your-Page)
+### [For Your Page](Get-For-Your-Page)
