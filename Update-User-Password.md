@@ -1,4 +1,4 @@
-### Update User
+### Update User Password
 
 /users/(user_id)
 
