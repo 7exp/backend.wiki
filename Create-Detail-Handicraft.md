@@ -1,8 +1,8 @@
-### Create Handicrafts
+### Create Detail Handicrafts
 
 /handicrafts/detail/(handicraft_id)
 
-This endpoint allows the client to create a new handicraft.
+This endpoint allows the client to create a new detail handicraft.
 
 #### Method
 
