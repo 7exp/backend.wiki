@@ -1,6 +1,6 @@
 ### Update User Password
 
-/users/(user_id)
+/users/{{user_id}}
 
 This endpoint allows the client to update an existing user password.
 
