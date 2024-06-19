@@ -1,6 +1,6 @@
 ### Update Handicrafts
 
-/handicrafts/(handicraft_id)
+/handicrafts/{{handicraft_id}}
 
 This endpoint allows the client to update an existing handicraft.
 
