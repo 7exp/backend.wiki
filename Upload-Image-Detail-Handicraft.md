@@ -1,6 +1,6 @@
 ### Upload Image Handicraft
 
-/image/detailhandicraft/(detailhandicraft_id)
+/image/detailhandicraft/{{detailhandicraft_id}}
 
 This endpoint allows the client to upload their detail handicraft image .
 
