@@ -1,6 +1,6 @@
 ### Upload User Image Profile
 
-/image/user/(user_id)
+/image/user/{{user_id}}
 
 This endpoint allows the client to upload their profile image.
 
