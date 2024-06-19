@@ -2,7 +2,7 @@
 
 /recognition?page=1
 
-This endpoint allows the client to create a new history handicraft.
+This endpoint allows the client to identify waste they collected and give them Handicraft recomendations that fits
 
 #### Method
 
