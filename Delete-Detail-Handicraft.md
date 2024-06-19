@@ -1,6 +1,6 @@
 ### Delete Detail Handicrafts
 
-/handicrafts/detail/(detail_handicraft_id)
+/handicrafts/detail/{{detail_handicraft_id}}
 
 This endpoint allows the client to delete an existing Detail handicraft.
 
