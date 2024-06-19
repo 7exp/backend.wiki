@@ -1,6 +1,6 @@
 ### Upload Image Handicraft
 
-/image/handicraft/(handicraft_id)
+/image/handicraft/{{handicraft_id}}
 
 This endpoint allows the client to upload their handicraft image .
 
