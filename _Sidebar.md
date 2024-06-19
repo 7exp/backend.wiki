@@ -15,6 +15,7 @@
 
 # Handicraft
 ### [Create Handicraft](Create-Handicrafts)
+### [Get Handicraft](Get-Handicraft-By-Id)
 ### [Update Handicraft](Update-Handicrafts)
 ### [Delete Handicraft](Delete-Handicrafts)
 ### [Search Handicraft](Search)
@@ -39,6 +40,7 @@
 
 # User
 ### [Create User Data](Update-User)
+### [Create User](Grt-User-By_Id)
 ### [Update User Password](Update-User-Password)
 ### [User Self](Get-User-Self)
 
