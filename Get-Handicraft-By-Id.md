@@ -1,6 +1,6 @@
 ### Get Handicraft By id
 
-/handicrafts/(handicraft_id)
+/handicrafts/{{handicraft_id}}
 
 This endpoint allows the client to get handicraft by id.
 
