@@ -1,6 +1,6 @@
 ### Delete History Handicrafts
 
-/history/handicrafts/(history_handicraft_id)
+/history/handicrafts/{{history_handicraft_id}}
 
 This endpoint allows the client to delete an existing history handicraft.
 
