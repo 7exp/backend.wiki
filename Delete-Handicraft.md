@@ -1,6 +1,6 @@
 ### Delete Handicrafts
 
-/handicrafts/(handicraft_id)
+/handicrafts/{{handicraft_id}}
 
 This endpoint allows the client to delete an existing handicraft.
 
