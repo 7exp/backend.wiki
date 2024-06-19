@@ -1,6 +1,6 @@
 ### Update Handicrafts
 
-/handicrafts/detail/(detail_handicraft_id)
+/handicrafts/detail/{{detail_handicraft_id}}
 
 This endpoint allows the client to update an existing detail handicraft.
 
