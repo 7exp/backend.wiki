@@ -1,6 +1,6 @@
 ### User Data by Id
 
-/users/(user_id)
+/users/{{user_id}}
 
 This endpoint allows the client to get user by id information.
 
