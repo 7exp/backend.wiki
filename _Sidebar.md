@@ -1,5 +1,4 @@
-# Overview
-### [Quick start](Quick-start)	 
+# Overview 
 
 # Auth
 ### [Register User](Register-User)
