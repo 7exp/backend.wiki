@@ -40,7 +40,7 @@
 
 # User
 ### [Create User Data](Update-User)
-### [Get User Id](Get-User-By_Id)
+### [Get User Id](Get-User-By-Id)
 ### [Update User Password](Update-User-Password)
 ### [User Self](Get-User-Self)
 
