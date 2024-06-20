@@ -1,4 +1,4 @@
-# Welcome to the backend wiki! 👋
+# Welcome to the backend API wiki! 👋
 
 ## Introduction
 This API documentation provides a comprehensive guide for developers to interact with the **Craft-It** application programmatically. 💻
