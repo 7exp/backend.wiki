@@ -4,52 +4,52 @@
 This API documentation provides a comprehensive guide for developers to interact with the **Craft-It** application programmatically. 💻
 Here, you'll find detailed information about the functionalities offered by the API: 📚
 ### Auth
-- [Register User](#register-user)
-- [Login User](#login-user)
-- [Get User Info](#get-user-info)
-- [Logout](#logout)
+- [Register User](Register-User)
+- [Login User](Login-User)
+- [Get User Info](Get-User-Info)
+- [Logout](Logout)
 
 ### Dashboard
-- [For Your Page](#get-for-your-page)
-- [Recently Added](#get-recently-added-handicraft)
-- [Continue History](#get-continue-history)
-- [Trending](#get-trending-handicraft)
+- [For Your Page](Get-For-Your-Page)
+- [Recently Added](Get-Recently-Added-Handicraft)
+- [Continue History](Get-Continue-History)
+- [Trending](Get-Trending-Handicraft)
 
 ## Handicraft
-- [Create Handicraft](#create-handicrafts)
-- [Get Handicraft](#get-handicraft-by-id)
-- [Update Handicraft](#update-handicrafts)
-- [Delete Handicraft](#delete-handicrafts)
-- [Search Handicraft](#search)
+- [Create Handicraft](Create-Handicrafts)
+- [Get Handicraft](Get-Handicraft-By-Id)
+- [Update Handicraft](Update-Handicrafts)
+- [Delete Handicraft](Delete-Handicrafts)
+- [Search Handicraft](Search)
 
 ### Detail Handicraft
-- [Create Detail Handicraft](#create-detail-handicraft)
-- [Update Detail Handicraft](#update-detail-handicraft)
-- [Delete Detail Handicraft](#delete-detail-handicraft)
+- [Create Detail Handicraft](Create-Detail-Handicraft)
+- [Update Detail Handicraft](Update-Detail-Handicraft)
+- [Delete Detail Handicraft](Delete-Detail-Handicraft)
 
 ### History Handicraft
-- [Create Handicraft](#history-handicraft)
-- [Update Handicraft](#update-handicraft)
-- [Delete Handicraft by Id](#delete-history-handicraft)
-- [Delete All Handicraft by User id](#delete-all-history-handicraft)
+- [Create Handicraft](History-Handicraft)
+- [Update Handicraft](Update-Handicraft)
+- [Delete Handicraft by Id](Delete-History-Handicraft)
+- [Delete All Handicraft by User id](Delete-All-History-Handicraft)
 
 ### Like
-- [Like or Unlike](#likes-or-unlike-for-handicraft)
-- [Get User Like for Handicraft](#get-user-like-for-handicraft)
+- [Like or Unlike](likes-or-Unlike-for-Handicraft)
+- [Get User Like for Handicraft](Get-User-Like-for-Handicraft)
 
 ### Recognition
-- [Recognition](#recognition)
+- [Recognition](Recognition)
 
 ### User
-- [Create User Data](#update-user)
-- [Create User](#grt-user-by_id)
-- [Update User Password](#update-user-password)
-- [User Self](#get-user-self)
+- [Create User Data](Update-User)
+- [Create User](Grt-User-By_Id)
+- [Update User Password](Update-User-Password)
+- [User Self](Get-User-Self)
 
 ### Upload Image
-- [Upload Image User](#upload-image-user)
-- [Upload Image Handicraft](#upload-image-handicraft)
-- [Upload Image Detail Handicraft](#upload-image-detail-handicraft)
+- [Upload Image User](Upload-Image-User)
+- [Upload Image Handicraft](Upload-Image-Handicraft)
+- [Upload Image Detail Handicraft](Upload-Image-Detail-Handicraft)
 
 Feel free to explore the API and dive into the details of each endpoint! If you have any questions or need further assistance, don't hesitate to reach out. 🙌
 **Happy crafting! 🎨✨**
