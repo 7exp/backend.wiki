@@ -42,7 +42,7 @@ Here, you'll find detailed information about the functionalities offered by the 
 
 ### User
 - [Create User Data](Update-User)
-- [Create User](Grt-User-By_Id)
+- [Get User By Id](Get-User-By_Id)
 - [Update User Password](Update-User-Password)
 - [User Self](Get-User-Self)
 
