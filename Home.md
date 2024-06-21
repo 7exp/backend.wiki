@@ -44,7 +44,7 @@ Here, you'll find detailed information about the functionalities offered by the 
 - [Create User Data](Update-User)
 - [Get User By Id](Get-User-By-Id)
 - [Update User Password](Update-User-Password)
-- [User Self](Get-User-Self)
+- [User Self](Get-User-Info)
 
 ### Upload Image
 - [Upload Image User](Upload-Image-User)
