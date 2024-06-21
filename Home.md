@@ -29,7 +29,7 @@ Here, you'll find detailed information about the functionalities offered by the 
 
 ### History Handicraft
 - [Create Handicraft](History-Handicraft)
-- [Update Handicraft](Update-Handicraft)
+- [Update Handicraft](Update-History-Handicraft)
 - [Delete Handicraft by Id](Delete-History-Handicraft)
 - [Delete All Handicraft by User id](Delete-All-History-Handicraft)
 
