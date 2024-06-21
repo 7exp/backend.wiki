@@ -16,7 +16,7 @@
 ### [Create Handicraft](Create-Handicrafts)
 ### [Get Handicraft](Get-Handicraft-By-Id)
 ### [Update Handicraft](Update-Handicrafts)
-### [Delete Handicraft](Delete-Handicrafts)
+### [Delete Handicraft](Delete-Handicraft)
 ### [Search Handicraft](Search)
 
 # Detail Handicraft
